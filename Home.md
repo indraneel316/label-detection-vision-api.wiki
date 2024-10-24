@@ -16,12 +16,12 @@ The first step is to set up the basic Node.js application structure. Below is a 
 
 ### Directory Structure:
 
-"project-directory/  
+project-directory/  
 ├── client/  
 │   └── index.html  
 ├── server.js  
 ├── app.yaml  
-└── package.json"
+└── package.json
 
 Now that the basic structure is in place, we can move on to installing the necessary packages for the project.
 
@@ -57,8 +57,8 @@ To use the Google Cloud Vision API, we need to authenticate with Google Cloud us
  To configure our application for deployment to **Google App Engine**,
 **In the `app.yaml` file** in the root directory of the project, We give the following attributes:
 
-"runtime: nodejs20  
-service: default"
+runtime: nodejs20  
+service: default
 
 This configuration tells Google App Engine which runtime to use (Node.js 20) and assigns the service as the default one.
 
