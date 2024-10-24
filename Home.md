@@ -74,21 +74,21 @@ Once the application is successfully deployed, users will be able to upload an i
 
 ## 7. Code Setup Screenshot
 
-"![Code Setup Screenshot](https://github.com/user-attachments/assets/36feb7a7-e663-41ea-b8d0-8ffb430a5eee)"
+![Code Setup Screenshot](https://github.com/user-attachments/assets/36feb7a7-e663-41ea-b8d0-8ffb430a5eee)
 
 ## 8. Hosted Website on Google Cloud
 
 Once deployed, the application will be hosted on Google Cloud. Below are screenshots showing the hosted app:
 
-"![Hosted Website Screenshot 1](https://github.com/user-attachments/assets/e5c58d9f-eac4-4bb0-99c4-7f1723bf863d)"
+![Hosted Website Screenshot 1](https://github.com/user-attachments/assets/e5c58d9f-eac4-4bb0-99c4-7f1723bf863d)
 
-"![Hosted Website Screenshot 2](https://github.com/user-attachments/assets/a0e64dc1-0a13-4a29-836d-69e021a50f83)"
+![Hosted Website Screenshot 2](https://github.com/user-attachments/assets/a0e64dc1-0a13-4a29-836d-69e021a50f83)
 
 ## 9. Image Analysis Output
 
 Once an image is uploaded, the detected labels and their confidence scores will be displayed:
 
-"![Image Analysis Output](https://github.com/user-attachments/assets/f10f21d6-c073-4ea1-95e1-1b8535b27cbd)"
+![Image Analysis Output](https://github.com/user-attachments/assets/f10f21d6-c073-4ea1-95e1-1b8535b27cbd)
 
 ---
 
